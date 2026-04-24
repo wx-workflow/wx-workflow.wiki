@@ -1,3 +1,11 @@
-Welcome to the ar-workflow wiki!
+Welcome to the `ar-workflow` wiki!
+
+`ar-workflow` is based on `rrfs-workflow` but includes AR specific changes.
+
+[build and run AR‐PS experiments](https://github.com/AR-PS/ar-workflow/wiki/build-and-run-AR%E2%80%90PS-experiments)
+
+[run ar‐workflow on Derecho (PBSPro)](https://github.com/NOAA-EMC/rrfs-workflow/wiki/run-rrfs%E2%80%90workflow-on-Derecho-(PBSPro))
 
 [sync with rrfs-workflow](https://github.com/AR-PS/ar-workflow/wiki/sync-with-rrfs%E2%80%90workflow)
+
+**["rrfs-workflow in-depth" slides](https://docs.google.com/presentation/d/1HPx2LzX8Hf9Imztl4OpyXdyTTWoN4hBOId4AP7bhyYM/edit?slide=id.g330660abd74_0_6#slide=id.g330660abd74_0_6) provide lots of great information for users and developers**
