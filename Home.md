@@ -2,7 +2,7 @@ Welcome to the `ar-workflow` wiki!
 
 `ar-workflow` is based on `rrfs-workflow` but includes AR specific changes.
 
-[build and run global12km experiments](https://github.com/AR-PS/ar-workflow/wiki/run-global12k-experiments-(cold_start_only))
+[build and run global12km experiments (cold_start_only)](https://github.com/AR-PS/ar-workflow/wiki/run-global12k-experiments-(cold_start_only))
 
 [build and run AR‐PS experiments](https://github.com/AR-PS/ar-workflow/wiki/build-and-run-AR%E2%80%90PS-experiments)
 
