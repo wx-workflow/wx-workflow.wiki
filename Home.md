@@ -6,7 +6,7 @@ Welcome to the `ar-workflow` wiki!
 
 [build and run AR‐PS experiments](https://github.com/AR-PS/ar-workflow/wiki/build-and-run-AR%E2%80%90PS-experiments)
 
-[run ar‐workflow on Derecho (PBSPro)](https://github.com/NOAA-EMC/rrfs-workflow/wiki/run-rrfs%E2%80%90workflow-on-Derecho-(PBSPro))
+[run ar‐workflow on Derecho (PBSPro)](https://github.com/AR-PS/ar-workflow/wiki/run-ar%E2%80%90workflow-on-Derecho-(PBSPro))
 
 [sync with rrfs-workflow](https://github.com/AR-PS/ar-workflow/wiki/sync-with-rrfs%E2%80%90workflow)
 
