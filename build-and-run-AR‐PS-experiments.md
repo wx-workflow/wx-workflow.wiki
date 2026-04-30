@@ -6,7 +6,7 @@ cd ar-workflow/src
 ./build.all
 ```
 Note: 
-1. The first command is to make sure `git-lfs` is loaded as it is required for cloning RDASApp
+1. The first command is to make sure `git-lfs` is loaded as it is required for cloning ADASApp
 2. `GIT_LFS_SKIP_SMUDGE=1` is to skip downloading git-lfs binary data used by JEDI ctests, which is NOT needed by ar-workflow.  
    This will avoid intermittent RDASApp checkout failures when JCSDA repositories exceed their LFS budget.
 3. If you run cold start forecasts only and don't need data assimilation, run `./build.all noda`.
