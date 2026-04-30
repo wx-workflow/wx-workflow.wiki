@@ -17,13 +17,13 @@ Note:
 1. The first command is to make sure `git-lfs` is loaded as it is required for cloning ADASApp
 2. `GIT_LFS_SKIP_SMUDGE=1` is to skip downloading git-lfs binary data used by JEDI ctests, which is NOT needed by ar-workflow.  
    This will avoid intermittent RDASApp checkout failures when JCSDA repositories exceed their LFS budget.
-3. `./build.all noda` is to build all components except JEDI executables which take a much longer time to complete.
+3. `./build.all noda` is to build all components except JEDI executables which take a much longer time to build.
 
 # 2. Setup and run experiments:
 ### 2.1. copy and modify exp.setup
 ```
 cd workflow
-cp exp/exp.global2km exp.global12km_coldstartonly
+cp exp/exp.global12km_coldstartonly exp.global12km_coldstartonly
 vi exp.global12km_coldstartonly # modify as needed; usually need to change OPSROOT, ACCOUNT, QUEUE, PARTITION
 ```
 In retro runs, for simplicity, `OPSROOT` provides a top directory for `COMROOT`, `DATAROOT` and `EXPDIR`. But this is NOT a must and you may set them separately without a shared top directory.
@@ -63,6 +63,7 @@ To reduce manual effort, we can execute `bkg_rrun` at the command line instead. 
 (c) Execute `rstat` to check workflow status, `rcheck YYYYMMDDHH task` to check details of a given task (such as why a task has not been submitted), `taskinfo YYYYMMDDHH task` to quickly get the location of the corresponding log file, STMP and COMROOT directories of a task.    
 
 **NOTE:**
+- Gaea does not support crontab, so it is recommended to use qrocoto on Gaea.
 - Check [README.md](../workflow/tools/qrocoto/README.md) or [detailed instructions](https://github.com/rrfsx/qrocoto/wiki/qrocoto) for more information about `qrocoto`.
 - If you get an error message, such as `Lmod has detected the following error...` or `...command not found...`, it means the rocoto module is NOT available in your current environment. Check [this page](https://github.com/AR-PS/ar-workflow/wiki/build-and-run-AR%E2%80%90PS-experiments#231-use-the-qrocoto-utilities-recommended-for-retro-runs) on how to resolve this issue. 
 
@@ -73,5 +74,3 @@ Add a crontab entry similar to the following to run the experiment continuously.
 ```
 */5 * * * * /home/role.rtrr/AR-PS/1.0.1/global12km/run_rocoto.sh
 ```
-# 3. Others
-The workflow depends on the environmental variables. If your environment defines and exports ar-workflow-specific environmental variables in an unexpected way or your environment is corrupt, the setup step may fail or generate incorrect `arps.xml`. Starting from a fresh terminal or `module purge` usually solves the problem.
