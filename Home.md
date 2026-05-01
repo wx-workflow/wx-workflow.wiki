@@ -6,6 +6,8 @@ Welcome to the `ar-workflow` wiki!
 
 [build and run AR‐PS experiments](https://github.com/AR-PS/ar-workflow/wiki/build-and-run-AR%E2%80%90PS-experiments)
 
+[Generate graphinfo, static.nc, invariant.nc and bumploc.nc](https://github.com/AR-PS/ar-workflow/wiki/Generate-graphinfo,-static.nc,-invariant.nc-and-or-bumploc.nc)
+
 [run ar‐workflow on Derecho (PBSPro)](https://github.com/AR-PS/ar-workflow/wiki/run-ar%E2%80%90workflow-on-Derecho-(PBSPro))
 
 [sync with rrfs-workflow](https://github.com/AR-PS/ar-workflow/wiki/sync-with-rrfs%E2%80%90workflow)
