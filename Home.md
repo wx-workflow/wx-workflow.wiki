@@ -8,6 +8,8 @@ Welcome to the `ar-workflow` wiki!
 
 [Generate graphinfo, static.nc, invariant.nc and bumploc.nc](https://github.com/AR-PS/ar-workflow/wiki/Generate-graphinfo,-static.nc,-invariant.nc-and-or-bumploc.nc)
 
+[Create a new mesh and include it in ar‐workflow](https://github.com/AR-PS/ar-workflow/wiki/Create-a-new-mesh-and-include-it-in-ar%E2%80%90workflow)
+
 [run ar‐workflow on Derecho (PBSPro)](https://github.com/AR-PS/ar-workflow/wiki/run-ar%E2%80%90workflow-on-Derecho-(PBSPro))
 
 [sync with rrfs-workflow](https://github.com/AR-PS/ar-workflow/wiki/sync-with-rrfs%E2%80%90workflow)
