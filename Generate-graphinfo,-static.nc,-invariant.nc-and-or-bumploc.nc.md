@@ -7,7 +7,7 @@
 Follow [this wiki](https://github.com/AR-PS/ar-workflow/wiki/run-global12k-experiments-(cold_start_only)) to clone and build ar-workflow.    
 
 # 2. get the grid.nc and graph.info files
-There are different methods to generate target `grid.nc` and `graph.info` files, such as downloading from the MPAS-Model website directly, creating global/regional domains using tools (such as `create_region`, `project_hexes`, etc).   
+There are different methods to generate target `grid.nc` and `graph.info` files, such as downloading from the MPAS-Model website directly, creating global/regional domains using tools (such as [`create_region`, `project_hexes`](https://github.com/AR-PS/ar-workflow/wiki/Create-a-new-mesh-and-include-it-in-ar%E2%80%90workflow#2-create-a-new-regional-mesh), etc).   
     
 This page assumes they are already available, for example `ar3.5km.grid.nc` and `ar3.5km.graph.info`.    
 <br>
