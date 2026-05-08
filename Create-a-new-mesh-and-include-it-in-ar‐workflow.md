@@ -100,7 +100,7 @@ ar3.5km/
 ### 2.1 Use `create_region` provided by the `MPAS-Limited-Area` utility. 
 This is to carve out a regional domain from an existing global mesh.  
 **Example:**  
-a. create a file `custom.ps`:  
+a. create a file `custom.pts`:  
 Here is the pts file used to generate the conus3km and conus12km domains:
 ```
 Type: custom
