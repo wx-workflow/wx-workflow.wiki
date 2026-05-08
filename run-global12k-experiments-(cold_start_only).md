@@ -10,7 +10,7 @@ For global or AR-PS developers, PRs should be submitted to `ar-workflow`. The co
 ```
 which git-lfs 2>/dev/null ||  module load git-lfs
 GIT_LFS_SKIP_SMUDGE=1 git clone --recursive https://github.com/AR-PS/ar-workflow
-cd ar-workflow/src
+cd ar-workflow/sorc
 ./build.all noda
 ```
 Note: 
