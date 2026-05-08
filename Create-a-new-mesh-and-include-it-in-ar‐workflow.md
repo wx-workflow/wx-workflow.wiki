@@ -5,7 +5,7 @@ Besides the above default meshes, so far, it is known that users have been runni
 
 ## 1. add a new mesh into ar-workflow
 
-To add a new domain in ar-workflow, one will need to prepare the following files under a directory named as `${MESH_NAME}` and then link this directory to under `${FIXrrfs}/`:
+To add a new domain in ar-workflow, one will need to prepare the following files under a directory named as `${MESH_NAME}` and then link this directory to under `fix/`:
 ```
 ${MESH_NAME}.grid.nc
 ${MESH_NAME}.static.nc
