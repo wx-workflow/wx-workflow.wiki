@@ -1,6 +1,6 @@
 Welcome to the `wx-workflow` wiki!
 
-`wx-workflow` supports the Atmospheric River Prediction System (**AR-PS**), three-dimensional Real-Time Mesoscale Analysis (**RTMA**), etc.    
+`wx-workflow` supports the Atmospheric River Prediction System (**AR-PS**), three-dimensional Real-Time Mesoscale Analysis (**RTMA**), Raid Refresh Forecast System (RRFS) etc.    
 It is based on `rrfs-workflow` but includes changes specific to **AR-PS**, **RTMA**, as well as global experiments.   
 We also created forks [`ar-workflow`](https://github.com/AR-PS/ar-workflow) and [`rtma-workflow`](https://github.com/RRFSx/rtma-workflow) for users who prefer to use a more relevant repo name when working on a specific application.    
 The forks' `develop` branches exactly follow that of `wx-workflow`. 
