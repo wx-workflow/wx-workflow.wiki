@@ -1,10 +1,11 @@
 We use `ar-workflow` to run global or AR-PS experiments.    
 
-At the moment, `ar-workflow` is a close fork of `rrfs-workflow` but contains a few global-specific or AR-PS-specific changes to facilitate running global or AR-PS experiments out-of-the-box as smoothly as possible.    
+`ar-workflow` is a fork of `wx-workflow`, which is based on `rrfs-workflow` but contains a few global-specific or AR-PS-specific changes to facilitate running global or AR-PS experiments out-of-the-box as smoothly as possible.    
 
-For global or AR-PS developers, PRs should be submitted to `ar-workflow`. The code managers syncs `rrfs-workflow` updates to `ar-workflow` as needed.
+For global or AR-PS developers, PRs should be submitted to `wx-workflow`.  
+All changes will be automatically sync'ed to `ar-workflow`.    
 
-`ar-workflow` provides extra global or AR-PS exp setup files, uses ADASApp (a close fork of RDASApp) for JEDI data assimilation, have a different README.md and other specific logics.
+`wx-workflow` provides extra global or AR-PS exp setup files, uses ADASApp (a close fork of RDASApp) for JEDI data assimilation, have a different README.md and other specific logics.
 
 ### 1. clone and build ar-workflow
 ```
