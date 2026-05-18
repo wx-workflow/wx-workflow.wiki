@@ -1,19 +1,19 @@
 sync with rrfs-workflow will be done by the repository manager as follows:
 
 ### 1. The `rrfs-mpas-jedi` branch
-visit https://github.com/AR-PS/ar-workflow/tree/rrfs-mpas-jedi, click `Sync fork` and then done
+visit https://github.com/AR-PS/wx-workflow/tree/rrfs-mpas-jedi, click `Sync fork` and then done
 
-### 2. The `ar-ps` branch
+### 2. The `develop` branch
 - **Make sure we sync the "rrfs-mpas-jedi" branch first**
 - **Do NOT use the `sync fork` button for this branch**
 
-`ar-ps` is our default branch for AR-PS. It hosts a few AR-PS specific changes.    
+`develop` is our default branch.    
 To sync with the `rrfs-mpas-jedi` branch, it is recommended to do it under a terminal:
 ```
-git clone git@github.com:ar-ps/ar-workflow
-cd ar-workflow
+git clone git@github.com:ar-ps/wx-workflow
+cd wx-workflow
 git checkout rrfs-mpas-jedi
-git checkout ar-ps
+git checkout develop
 git merge rrfs-mpas-jedi
 ```
 - If the merge is trivial without any conflicts, just `git push` and then done.
