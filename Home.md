@@ -11,7 +11,7 @@ Any new commits to the `wx-workflow`'s develop branch will be sync'ed to the abo
 
 [build and run AR‐PS experiments](https://github.com/wx-workflow/wx-workflow/wiki/build-and-run-AR%E2%80%90PS-experiments)
 
-[Generate graphinfo, static.nc, invariant.nc and bumploc.nc](https://github.com/w/wx-workflow/wiki/Generate-graphinfo,-static.nc,-invariant.nc-and-or-bumploc.nc)
+[Generate graphinfo, static.nc, invariant.nc and bumploc.nc](https://github.com/wx-workflow/wx-workflow/wiki/Generate-graphinfo,-static.nc,-invariant.nc-and-or-bumploc.nc)
 
 [Create a new mesh and include it in wx-workflow](https://github.com/wx-workflow/wx-workflow/wiki/Create-a-new-mesh-and-include-it-in-ar%E2%80%90workflow)
 
