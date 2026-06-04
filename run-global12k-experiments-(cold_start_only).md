@@ -39,7 +39,9 @@ This Python script creates an experiment directory (i.e. `EXPDIR`), writes out a
 If you get any errors when running `setup_rocoto.py`, it is mostly because the currently loaded Python does not have required packages (such as 'dateutil').    
 You can use the Python environment included in ar-workflow by running
 ```
-source ../workflow/tools/load_bokeh.sh
+source ../workflow/tools/load_pyDAmonitor
+<img width="775" height="233" alt="image" src="https://github.com/user-attachments/assets/f446d05c-d8fb-4cb6-8f98-2c03930eafde" />
+.sh
 ```
 and then run `setup_rocoto.py` again.  
 If the above source command fails to load a working Python environment, it usually means there is a module conflict. You may do `module purge` and/or start over from a clean terminal window.
