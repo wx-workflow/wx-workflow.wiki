@@ -41,7 +41,9 @@ Slurm places the job in a queue and schedules it when the requested resources be
 
 Users can monitor their jobs with `squeue -u $USER`. This command displays the status of the user's jobs, including which jobs are running and which are waiting in the queue.
 
-**Note**: When using **wx-workflow**, users do not need to explicitly run `sbatch`. The workflow manager automatically generates and submits the underlying Slurm jobs on your behalf. User can still use `squeue -u $USER` to monitor the job status.
+**Note1**: When using **wx-workflow**, users do not need to explicitly run `sbatch`. The workflow manager automatically generates and submits the underlying Slurm jobs on your behalf. User can still use `squeue -u $USER` to monitor the job status.
+
+**Note2**: The same set of storage nodes may be mounted to multiple compute-node clusters. For example, `/scratch3` and `/scratch4` are mounted on both `ursa` and `hera` in NOAA RDHPCS. So although `ursa` and `hera` are different computing systems, they can access the same storage space. Similarly, `/work` and `/work2` are mounted on both `orion` and `hercules` in the MSU HPC systems, enabling access to the same shared disk space from either cluster.  
 
 # 2. What's a workflow?
 
