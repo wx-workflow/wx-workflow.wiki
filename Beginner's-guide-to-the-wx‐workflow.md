@@ -75,8 +75,6 @@ Under the hood, the workflow manager can:
 
 Several workflow managers are commonly used in the weather and climate community, including [ecFlow](https://ecflow.readthedocs.io/en/latest/), [Cylc](https://cylc.github.io/), and [Rocoto](https://noaa-gsl.github.io/rocoto/). Currently, rrfs-workflow supports only Rocoto, which is generally well suited for research and development environments.
 
-The workflow will connect different tasks logically, set correct dependencies, roll over from one hour (dubbed cycle) to another hour, one day to another day, etc. It can write a job card under the hood, submit the job, monitor the job status, decide what to do next based on the current situation.
-
 Unlike some workflow managers, Rocoto does not use a continuously running background server. Instead, workflow execution progresses only when the `rocotorun` command is executed. Therefore, users must run `rocotorun` periodically to advance the workflow and submit newly eligible jobs.
 
 In practice, this process can be automated by:
