@@ -73,7 +73,7 @@ Under the hood, the workflow manager can:
 - Handle retries and failures
 - Advance the workflow to future cycles
 
-Several workflow managers are commonly used in the weather and climate community, including [ecFlow](https://ecflow.readthedocs.io/en/latest/), [Cylc](https://cylc.github.io/), and [Rocoto](https://noaa-gsl.github.io/rocoto/). Currently, rrfs-workflow supports only Rocoto, which is generally well suited for research and development environments.
+Several workflow managers are commonly used in the weather and climate community, including [ecFlow](https://ecflow.readthedocs.io/en/latest/), [Cylc](https://cylc.github.io/), and [Rocoto](https://noaa-gsl.github.io/rocoto/). Currently, wx-workflow supports only Rocoto, which is generally well suited for research and development environments.
 
 Unlike some workflow managers, Rocoto does not use a continuously running background server. Instead, workflow execution progresses only when the `rocotorun` command is executed. Therefore, users must run `rocotorun` periodically to advance the workflow and submit newly eligible jobs.
 
