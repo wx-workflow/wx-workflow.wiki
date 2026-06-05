@@ -1,4 +1,4 @@
-_(note: wx-workflow is an umbrella name for rrfs-workflow, rtma-workflow, ar-workflow, etc)_
+_(note: `wx-workflow` is an umbrella name for `rrfs-workflow`, `rtma-workflow`, `ar-workflow`, etc)_
 
 For a beginner with limited experiences with HPC (High Performance Computer) and/or scientific workflow, this wiki page tries to provide some background knowledge to help spin up faster with the overall system and better understand other wiki pages.
 
