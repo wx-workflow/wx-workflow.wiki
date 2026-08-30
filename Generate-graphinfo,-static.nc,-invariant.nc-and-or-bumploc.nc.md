@@ -3,15 +3,15 @@
 - Due to the 2 stream strategy used in a cycling workflow, we use **invariant.nc** instead of an expanded **static.nc** with vertical grid included.    
 - **invariant.nc** is different for different INPUT external models (GFS, GEFS, RAP, etc).
 
-# 1. clone and build ar-workflow
-Follow [this wiki](https://github.com/AR-PS/ar-workflow/wiki/run-global12k-experiments-(cold_start_only)) to clone and build ar-workflow.    
+# 1. clone and build wx-workflow
+Follow [this wiki](https://github.com/wx-workflow/wx-workflow/wiki/run-global12k-experiments-(cold_start_only)) to clone and build wx-workflow.    
 
 # 2. get the grid.nc and graph.info files
-There are different methods to generate target `grid.nc` and `graph.info` files, such as downloading from the MPAS-Model website directly, creating global/regional domains using tools (such as [`create_region`, `project_hexes`](https://github.com/AR-PS/ar-workflow/wiki/Create-a-new-mesh-and-include-it-in-ar%E2%80%90workflow#2-create-a-new-regional-mesh), etc).   
+There are different methods to generate target `grid.nc` and `graph.info` files, such as downloading from the MPAS-Model website directly, creating global/regional domains using tools (such as [`create_region`, `project_hexes`](https://github.com/wx-workflow/wx-workflow/wiki/Create-a-new-mesh-and-include-it-in-ar%E2%80%90workflow#2-create-a-new-regional-mesh), etc).   
     
 This page assumes they are already available, for example `ar3.5km.grid.nc` and `ar3.5km.graph.info`.    
 <br>
-Copy the files to `ar-workflow/fix` as follows:
+Copy the files to `wx-workflow/fix` as follows:
 ```
 mkdir -p fix/ar3.5km/graphinfo
 cp ar3.5km.grid.nc to fix/ar3.5km
@@ -20,7 +20,7 @@ cp ar3.5km.graph.info to fix/ar3.5km/graphinfo
 ### 2.1 Generate grahpinfo files
 Follow the following example to generate needed graphinfo partition files to be used in the subsequent steps.
 ```
-source ar-workflow/workflow/tools/load_rrfs.sh
+source wx-workflow/workflow/tools/load_rrfs.sh
 module load metis
 gpmetis -minconn -contig -niter=200 ar3.5km.graph.info  80
 ...
@@ -29,9 +29,9 @@ Note:
 (1). 80 is the target numbers of PEs, replace with your own target number.    
 (2). replace `ar3.5km.graph.info` with your "graph.info" file name.
 
-# 3. Set up an ar-workflow experiment for generating `static.nc` and `ugwp_oro_data.nc`
+# 3. Set up an wx-workflow experiment for generating `static.nc` and `ugwp_oro_data.nc`
 
-More details about setting up an ar-workflow experiment can be found in [this wiki](https://github.com/AR-PS/ar-workflow/wiki/run-global12k-experiments-(cold_start_only)). Here we only provide a brief guidance on the setting part.
+More details about setting up an wx-workflow experiment can be found in [this wiki](https://github.com/wx-workflow/wx-workflow/wiki/run-global12k-experiments-(cold_start_only)). Here we only provide a brief guidance on the setting part.
 
 ### 3.1. start from a template exp file, such as `exp/exp.ar3.5km`
 Set `MESH_NAME`, `COLDSTART_CYCS_DO_DA=true` (if generating bumploc.nc) and other variables as needed.    
@@ -97,7 +97,7 @@ bumploc NICAS files are only needed for data assimilation.
 
 ### 5.1. Restore `parm/` changes made in previous steps
 ```
-cd ar-workflow
+cd wx-workflow
 git checkout parm scripts
 ```
 ### 5.2. Tweak the `jedivar` task for the generation of bumploc files 
