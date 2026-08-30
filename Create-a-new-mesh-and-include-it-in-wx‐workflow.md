@@ -1,11 +1,11 @@
-ar-workflow can run on different meshes (or domains), global, regional or global variable resolution.    
+wx-workflow can run on different meshes (or domains), global, regional or global variable resolution.    
 By default, it provides `conus3km`, `conus12km` and `na12km` meshes on all supported platforms.    
 
 Besides the above default meshes, so far, it is known that users have been running the following domains, `south3.5km`, `ea5km`, `ar3.5km`, `global-15-3km`, `global12km`, `eu12km`, `sf1km`, etc.
 
-## 1. add a new mesh into ar-workflow
+## 1. add a new mesh into wx-workflow
 
-To add a new domain in ar-workflow, one will need to prepare the following files under a directory named as `${MESH_NAME}` and then link this directory to under `fix/`:
+To add a new domain in wx-workflow, one will need to prepare the following files under a directory named as `${MESH_NAME}` and then link this directory to under `fix/`:
 ```
 ${MESH_NAME}.grid.nc
 ${MESH_NAME}.static.nc
@@ -17,7 +17,7 @@ graphinfo/
     ${MESH_NAME}.graph.info.${ranks}
     ......
 ```
-NOTE: follow [this wiki](https://github.com/AR-PS/ar-workflow/wiki/Generate-graphinfo,-static.nc,-invariant.nc-and-or-bumploc.nc) to generate `graphinfo`, `static.nc`, `invariant.nc` and bumploc files when needed.
+NOTE: follow [this wiki](https://github.com/wx-workflow/wx-workflow/wiki/Generate-graphinfo,-static.nc,-invariant.nc-and-or-bumploc.nc) to generate `graphinfo`, `static.nc`, `invariant.nc` and bumploc files when needed.
 
 If doing the ensemble bump localization in the 3DEnVAR part, add the following files:
 ```
@@ -35,7 +35,7 @@ NOTE: replace `${MESH_NAME}` with the actual value, `${ranks}` with the number o
 
 One can also add an optional `misc` to hold information relevant to this mesh, such as how this mesh is generated, etc.
 
-In ar-workflow, need to add one section into `config_resources/config.meshdep`. Here is an example:
+In wx-workflow, need to add one section into `config_resources/config.meshdep`. Here is an example:
 ```
 elif [[ ${MESH_NAME} == "ar3.5km" ]]; then
   export FCST_DT=25
