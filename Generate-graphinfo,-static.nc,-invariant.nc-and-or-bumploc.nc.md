@@ -38,7 +38,7 @@ Set `MESH_NAME`, `COLDSTART_CYCS_DO_DA=true` (if generating bumploc.nc) and othe
 Then run `setup_rocoto.py` to create an experiment.    
 
 ### 3.2. Prepare for the `ic` task
-Go to `EXPDIR` created in step 3.1, run one `ungrib_ic` task, e.g. `rboot 202405060000 ungrib_c`.    
+Go to `EXPDIR` created in step 3.1, run one `ungrib_ic` task, e.g. `rboot 202405060000 ungrib_ic`.    
 This is to generate the intermediate binary file for the `ic` task (i.e. running `init_atmosphere`)    
 
 After the successful completion of `ungrib_ic`, run the following commands to update `namelist.init_atmosphere`, `streams.init_atmosphere` and `exrrfs_ic.sh`
