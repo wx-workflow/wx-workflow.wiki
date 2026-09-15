@@ -8,6 +8,8 @@ It is based on `rrfs-workflow` but includes changes specific to **AR-PS**, **RTM
 
 [build and run AR‐PS experiments](https://github.com/wx-workflow/wx-workflow/wiki/build-and-run-AR%E2%80%90PS-experiments)
 
+[build and run RTMA experiments](https://github.com/wx-workflow/wx-workflow/wiki/build-and-run-RTMA-experiments)
+
 [Generate graphinfo, static.nc, invariant.nc and bumploc.nc](https://github.com/wx-workflow/wx-workflow/wiki/Generate-graphinfo,-static.nc,-invariant.nc-and-or-bumploc.nc)
 
 [Create a new mesh and include it in wx-workflow](https://github.com/wx-workflow/wx-workflow/wiki/Create-a-new-mesh-and-include-it-in-wx%E2%80%90workflow)
