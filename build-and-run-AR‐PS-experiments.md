@@ -73,7 +73,7 @@ Run `scrontab -e` and add a scrontab entry similar to the following to run the e
 #SCRON --mail-user=@replace_with_your_email@
 #SCRON --dependency=singleton
 #SCRON --job-name=scrontab_runrocoto
-#SCRON --output=/gpfs/f6/arfs-gsl/world-shared/gge/ar-ps/OPSROOT/dec2025/exp/arpsldet/log.runrocoto
+#SCRON --output=/gpfs/f6/arfs-gsl/world-shared/gge/ar-ps/OPSROOT/dec2025/exp/arpsdet/log.runrocoto
 */5 * * * * /gpfs/f6/arfs-gsl/world-shared/gge/ar-ps/OPSROOT/dec2025/exp/arpsdet/run_rocoto.sh no-server
 ```
 Note: An example scrontab entry is provided in the header comments of the `run_rocoto.sh` script.
