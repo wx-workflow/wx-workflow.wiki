@@ -61,7 +61,7 @@ To reduce manual effort, we can execute `bkg_rrun` at the command line instead. 
 We can also use `./run_rocoto.sh` to launch the experiment.    
 Run `crontab -e` and add a crontab entry similar to the following to run the experiment continuously.
 ```
-*/5 * * * * /home/role.rtrr/global/1.0.1/conus3km/run_rocoto.sh
+*/5 * * * * /home/role.rtrr/global/1.0.1/g10km/run_rocoto.sh
 ```
 Note: An example crontab entry is provided in the header comments of the `run_rocoto.sh` script.
 
