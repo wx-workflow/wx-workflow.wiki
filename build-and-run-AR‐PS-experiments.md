@@ -33,8 +33,8 @@ This Python script creates an experiment directory (i.e. `EXPDIR`), writes out a
 If the above source command fails to load a working Python environment, it usually means there is a module conflict. You may do `module purge` and/or start over from a clean terminal window.
        
 ### 2.3 run and monitor experiments
-Currently, wx-workflow supports the [`rocoto`](https://christopherwharrop.github.io/rocoto/) workflow management system. All tasks are defined in the `global.xml` file under `EXPDIR`, which is created in the previous step.    
-There are two ways to run `global.xml` and monitor its progress. Use either one based on your preference.    
+Currently, wx-workflow supports the [`rocoto`](https://christopherwharrop.github.io/rocoto/) workflow management system. All tasks are defined in the `arps.xml` file under `EXPDIR`, which is created in the previous step.    
+There are two ways to run `arps.xml` and monitor its progress. Use either one based on your preference.    
 
 #### 2.3.1 Use the `qrocoto` utilities (recommended for retro runs)
 The [`qrocoto`](https://github.com/RRFSx/qrocoto/wiki/qrocoto) utilities are included in wx-workflow and ready to use under `EXPDIR/qrocoto`.    
@@ -59,7 +59,7 @@ To reduce manual effort, we can execute `bkg_rrun` at the command line instead. 
 We can also use `./run_rocoto.sh` to launch the experiment.    
 Run `crontab -e` and add a crontab entry similar to the following to run the experiment continuously.
 ```
-*/5 * * * * /home/role.rtrr/global/1.0.1/conus3km/run_rocoto.sh
+*/5 * * * * /home/role.rtrr/ar-ps/1.0.1/dec2025/run_rocoto.sh
 ```
 Note: An example crontab entry is provided in the header comments of the `run_rocoto.sh` script.
 
@@ -73,8 +73,8 @@ Run `scrontab -e` and add a scrontab entry similar to the following to run the e
 #SCRON --mail-user=@replace_with_your_email@
 #SCRON --dependency=singleton
 #SCRON --job-name=scrontab_runrocoto
-#SCRON --output=/gpfs/f6/arfs-gsl/world-shared/gge/global/OPSROOT/g10km/exp/globaldet/log.runrocoto
-*/5 * * * * /gpfs/f6/arfs-gsl/world-shared/gge/global/OPSROOT/g10km/exp/globaldet/run_rocoto.sh no-server
+#SCRON --output=/gpfs/f6/arfs-gsl/world-shared/gge/ar-ps/OPSROOT/dec2025/exp/arpsldet/log.runrocoto
+*/5 * * * * /gpfs/f6/arfs-gsl/world-shared/gge/ar-ps/OPSROOT/dec2025/exp/arpsdet/run_rocoto.sh no-server
 ```
 Note: An example scrontab entry is provided in the header comments of the `run_rocoto.sh` script.
 
